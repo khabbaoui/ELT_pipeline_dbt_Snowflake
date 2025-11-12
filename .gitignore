@@ -1,0 +1,14 @@
+.env
+*.env
+venv/
+pln_env/
+
+*.pyc
+
+
+.vscode/
+.idea/
+
+
+.DS_Store
+Thumbs.db
