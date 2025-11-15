@@ -1,0 +1,223 @@
+[0m15:41:02.338815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75a3f29c2060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75a3f08ccef0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75a3f1e123f0>]}
+
+
+============================== 15:41:02.343647 | 8b70e387-c470-48ac-a9ba-f07a8295a099 ==============================
+[0m15:41:02.343647 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m15:41:02.344482 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'target_path': 'None', 'partial_parse': 'True', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'use_colors': 'True', 'warn_error': 'None', 'printer_width': '80', 'quiet': 'False', 'log_cache_events': 'False', 'debug': 'False', 'introspect': 'True', 'indirect_selection': 'eager', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'empty': 'None', 'write_json': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'invocation_command': 'dbt init movielens_dbt', 'profiles_dir': '/home/khabbaoui-oth/.dbt', 'log_path': 'logs'}
+[0m15:41:02.362815 [info ] [MainThread]: Creating dbt configuration folder at /home/khabbaoui-oth/.dbt
+[0m15:41:02.365528 [debug] [MainThread]: Starter project path: /home/khabbaoui-oth/Music/build_elt_pipeline/pln_env/lib/python3.12/site-packages/dbt/include/starter_project
+[0m15:41:02.370487 [info ] [MainThread]: 
+Your new dbt project "movielens_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:41:02.371203 [info ] [MainThread]: Setting up your profile.
+[0m15:31:01.971240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7024d3a56bd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7024d3a96c00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7024d3a96b70>]}
+
+
+============================== 15:31:01.977017 | 95aaf640-45dd-4c04-99c2-104b14020ed9 ==============================
+[0m15:31:01.977017 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m15:31:01.978190 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'write_json': 'True', 'target_path': 'None', 'log_cache_events': 'False', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'log_format': 'default', 'printer_width': '80', 'static_parser': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'profiles_dir': '/home/khabbaoui-oth/.dbt', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'empty': 'False', 'no_print': 'None', 'log_path': 'logs', 'invocation_command': 'dbt run'}
+[0m15:31:01.979178 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:31:01.981335 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.083615474, "process_in_blocks": "50152", "process_kernel_time": 0.256513, "process_mem_max_rss": "98708", "process_out_blocks": "8", "process_user_time": 2.213804}
+[0m15:31:01.982493 [debug] [MainThread]: Command `dbt run` failed at 15:31:01.982319 after 0.09 seconds
+[0m15:31:01.983152 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7024d5d668d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7024d3720ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7024d3a96c00>]}
+[0m15:31:01.983939 [debug] [MainThread]: Flushing usage events
+[0m15:31:02.986003 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:36:02.257493 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x777114630ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x777114c2dd30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7771159560c0>]}
+
+
+============================== 15:36:02.261470 | b3a1f999-4c54-49be-9908-a87da07744fd ==============================
+[0m15:36:02.261470 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m15:36:02.262381 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'empty': 'None', 'log_format': 'default', 'partial_parse': 'True', 'write_json': 'True', 'log_path': 'logs', 'printer_width': '80', 'indirect_selection': 'eager', 'warn_error': 'None', 'cache_selected_only': 'False', 'static_parser': 'True', 'quiet': 'False', 'version_check': 'True', 'debug': 'False', 'profiles_dir': '/home/khabbaoui-oth/.dbt', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'no_print': 'None', 'invocation_command': 'dbt init dbt_transformation', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'use_colors': 'True', 'target_path': 'None'}
+[0m15:36:02.283746 [debug] [MainThread]: Starter project path: /home/khabbaoui-oth/Music/build_elt_pipeline/pln_env/lib/python3.12/site-packages/dbt/include/starter_project
+[0m15:36:02.288911 [info ] [MainThread]: 
+Your new dbt project "dbt_transformation" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:36:02.289523 [info ] [MainThread]: Setting up your profile.
+[0m15:38:01.557386 [info ] [MainThread]: Profile dbt_transformation written to /home/khabbaoui-oth/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:38:01.562348 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 119.37962, "process_in_blocks": "178136", "process_kernel_time": 0.591248, "process_mem_max_rss": "200664", "process_out_blocks": "80", "process_user_time": 3.704887}
+[0m15:38:01.565622 [debug] [MainThread]: Command `dbt init` succeeded at 15:38:01.565030 after 119.38 seconds
+[0m15:38:01.567651 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x777113d2f950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7770fbf91520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7770f9a2a3f0>]}
+[0m15:38:01.569617 [debug] [MainThread]: Flushing usage events
+[0m15:38:02.727377 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:38:31.488821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bcc620eb440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bcc633461b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bcc619e7590>]}
+
+
+============================== 15:38:31.492668 | f4e4b831-68dc-4b59-a13d-5c68907bfd31 ==============================
+[0m15:38:31.492668 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m15:38:31.493394 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'quiet': 'False', 'target_path': 'None', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'profiles_dir': '/home/khabbaoui-oth/.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'log_path': 'logs', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'static_parser': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'write_json': 'True', 'invocation_command': 'dbt debug', 'introspect': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'use_experimental_parser': 'False'}
+[0m15:38:31.504291 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m15:38:31.505012 [info ] [MainThread]: python version: 3.12.3
+[0m15:38:31.505684 [info ] [MainThread]: python path: /home/khabbaoui-oth/Music/build_elt_pipeline/pln_env/bin/python3
+[0m15:38:31.506456 [info ] [MainThread]: os info: Linux-6.14.0-28-generic-x86_64-with-glibc2.39
+[0m15:38:32.286842 [info ] [MainThread]: Using profiles dir at /home/khabbaoui-oth/.dbt
+[0m15:38:32.287478 [info ] [MainThread]: Using profiles.yml file at /home/khabbaoui-oth/.dbt/profiles.yml
+[0m15:38:32.288134 [info ] [MainThread]: Using dbt_project.yml file at /home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml
+[0m15:38:32.289569 [info ] [MainThread]: adapter type: snowflake
+[0m15:38:32.290461 [info ] [MainThread]: adapter version: 1.10.2
+[0m15:38:32.291319 [info ] [MainThread]: Configuration:
+[0m15:38:32.292086 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:38:32.292894 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:38:32.293599 [info ] [MainThread]: Required dependencies:
+[0m15:38:32.294374 [debug] [MainThread]: Executing "git --help"
+[0m15:38:32.298753 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:38:32.299905 [debug] [MainThread]: STDERR: "b''"
+[0m15:38:32.300782 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:38:32.301526 [info ] [MainThread]: Connection:
+[0m15:38:32.302275 [info ] [MainThread]:   account: kvlqkpp-rc69118
+[0m15:38:32.303369 [info ] [MainThread]:   user: dbt
+[0m15:38:32.304233 [info ] [MainThread]:   database: MOVIELENS
+[0m15:38:32.305042 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m15:38:32.305797 [info ] [MainThread]:   role: TRANSFORM_ROLE
+[0m15:38:32.306513 [info ] [MainThread]:   schema: RAW
+[0m15:38:32.307227 [info ] [MainThread]:   authenticator: None
+[0m15:38:32.308018 [info ] [MainThread]:   oauth_client_id: None
+[0m15:38:32.308776 [info ] [MainThread]:   query_tag: None
+[0m15:38:32.309588 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:38:32.310455 [info ] [MainThread]:   host: None
+[0m15:38:32.311328 [info ] [MainThread]:   port: None
+[0m15:38:32.312238 [info ] [MainThread]:   proxy_host: None
+[0m15:38:32.313072 [info ] [MainThread]:   proxy_port: None
+[0m15:38:32.313900 [info ] [MainThread]:   protocol: None
+[0m15:38:32.314831 [info ] [MainThread]:   connect_retries: 1
+[0m15:38:32.315763 [info ] [MainThread]:   connect_timeout: None
+[0m15:38:32.316396 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:38:32.317264 [info ] [MainThread]:   retry_all: False
+[0m15:38:32.318084 [info ] [MainThread]:   insecure_mode: False
+[0m15:38:32.319021 [info ] [MainThread]:   reuse_connections: True
+[0m15:38:32.319860 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m15:38:32.320859 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m15:38:32.475024 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:38:32.512889 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:38:32.513453 [debug] [MainThread]: On debug: select 1 as id
+[0m15:38:32.513869 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:38:37.237649 [debug] [MainThread]: SQL status: SUCCESS 1 in 4.723 seconds
+[0m15:38:37.246232 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:38:37.250674 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:38:37.255615 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml> not found
+
+[0m15:38:37.265577 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 5.8504896, "process_in_blocks": "12064", "process_kernel_time": 0.415856, "process_mem_max_rss": "226492", "process_out_blocks": "2320", "process_user_time": 4.402484}
+[0m15:38:37.273102 [debug] [MainThread]: Command `dbt debug` failed at 15:38:37.271571 after 5.86 seconds
+[0m15:38:37.279960 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:38:37.286654 [debug] [MainThread]: On debug: Close
+[0m15:38:37.438162 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bcc61df6570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bcc472bdfd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7bcc476470e0>]}
+[0m15:38:37.444508 [debug] [MainThread]: Flushing usage events
+[0m15:38:38.365643 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:21:26.951988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d8b254aa8d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d8b24c92360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d8b26cc62d0>]}
+
+
+============================== 19:21:26.955245 | e3ce70e0-9c97-48d5-a48c-6b49deb69a28 ==============================
+[0m19:21:26.955245 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m19:21:26.955939 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'no_print': 'None', 'introspect': 'True', 'debug': 'False', 'write_json': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'static_parser': 'True', 'version_check': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'cache_selected_only': 'False', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'printer_width': '80', 'quiet': 'False', 'invocation_command': 'dbt debug --profiles-dir .', 'profiles_dir': '.', 'log_cache_events': 'False', 'log_format': 'default', 'warn_error': 'None', 'use_colors': 'True'}
+[0m19:21:26.964154 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m19:21:26.964763 [info ] [MainThread]: python version: 3.12.3
+[0m19:21:26.965328 [info ] [MainThread]: python path: /home/khabbaoui-oth/Music/build_elt_pipeline/pln_env/bin/python3
+[0m19:21:26.965777 [info ] [MainThread]: os info: Linux-6.14.0-28-generic-x86_64-with-glibc2.39
+[0m19:21:27.570259 [info ] [MainThread]: Using profiles dir at .
+[0m19:21:27.570803 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m19:21:27.571334 [info ] [MainThread]: Using dbt_project.yml file at /home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml
+[0m19:21:27.571781 [info ] [MainThread]: Configuration:
+[0m19:21:27.572181 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m19:21:27.572723 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m19:21:27.573243 [info ] [MainThread]: Required dependencies:
+[0m19:21:27.573953 [debug] [MainThread]: Executing "git --help"
+[0m19:21:27.576979 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:21:27.577628 [debug] [MainThread]: STDERR: "b''"
+[0m19:21:27.578123 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:21:27.578646 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m19:21:27.579322 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m19:21:27.579807 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_transformation", target "dev" invalid: 'account' is a required property
+
+
+[0m19:21:27.580334 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml> not found
+
+[0m19:21:27.581528 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.69041103, "process_in_blocks": "0", "process_kernel_time": 0.170605, "process_mem_max_rss": "201940", "process_out_blocks": "32", "process_user_time": 2.286705}
+[0m19:21:27.582234 [debug] [MainThread]: Command `dbt debug` failed at 19:21:27.582123 after 0.69 seconds
+[0m19:21:27.582777 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d8b281655e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d8b0a929520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d8b0a649460>]}
+[0m19:21:27.583199 [debug] [MainThread]: Flushing usage events
+[0m19:21:28.547716 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:21:51.844405 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ca001e65370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ca001582c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ca00387af00>]}
+
+
+============================== 19:21:51.847704 | d480c22c-5b2f-46fc-903b-fd68ab56668d ==============================
+[0m19:21:51.847704 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m19:21:51.848395 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'no_print': 'None', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'quiet': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'introspect': 'True', 'profiles_dir': '.', 'log_path': 'logs', 'target_path': 'None', 'log_format': 'default', 'static_parser': 'True', 'empty': 'False', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'invocation_command': 'dbt run --profiles-dir .', 'partial_parse': 'True', 'write_json': 'True'}
+[0m19:21:51.848937 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:21:51.850073 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.066891216, "process_in_blocks": "0", "process_kernel_time": 0.129896, "process_mem_max_rss": "99168", "process_out_blocks": "0", "process_user_time": 1.442845}
+[0m19:21:51.850641 [debug] [MainThread]: Command `dbt run` failed at 19:21:51.850530 after 0.07 seconds
+[0m19:21:51.851039 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ca000f00ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ca001543920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ca0013a2e70>]}
+[0m19:21:51.851471 [debug] [MainThread]: Flushing usage events
+[0m19:21:52.711046 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:52:17.663139 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74f46d6ce510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74f46ee7ae70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74f46f008bf0>]}
+
+
+============================== 20:52:17.666386 | b9350846-23be-4d73-932d-d2a9e0f792b3 ==============================
+[0m20:52:17.666386 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m20:52:17.667095 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'version_check': 'True', 'static_parser': 'True', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'no_print': 'None', 'warn_error': 'None', 'empty': 'False', 'partial_parse': 'True', 'log_format': 'default', 'write_json': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'introspect': 'True', 'indirect_selection': 'eager', 'profiles_dir': '/home/khabbaoui-oth/.dbt', 'quiet': 'False', 'log_path': 'logs', 'log_cache_events': 'False', 'debug': 'False', 'invocation_command': 'dbt run', 'target_path': 'None'}
+[0m20:52:17.667648 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:52:17.668745 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.06622427, "process_in_blocks": "0", "process_kernel_time": 0.157403, "process_mem_max_rss": "98924", "process_out_blocks": "8", "process_user_time": 1.506288}
+[0m20:52:17.669294 [debug] [MainThread]: Command `dbt run` failed at 20:52:17.669175 after 0.07 seconds
+[0m20:52:17.669683 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74f46c407ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74f46d30f260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74f46ee7ae70>]}
+[0m20:52:17.670099 [debug] [MainThread]: Flushing usage events
+[0m20:52:18.514654 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:06:54.451135 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aa542a1ce30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aa542ac5ee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aa540ad4590>]}
+
+
+============================== 22:06:54.454508 | 16966478-85bb-4ae9-b78d-abcadf88409d ==============================
+[0m22:06:54.454508 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m22:06:54.455218 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'quiet': 'False', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'empty': 'False', 'invocation_command': 'dbt run', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'target_path': 'None', 'log_format': 'default', 'printer_width': '80', 'use_colors': 'True', 'introspect': 'True', 'profiles_dir': '/home/khabbaoui-oth/.dbt', 'no_print': 'None', 'write_json': 'True', 'static_parser': 'True', 'log_cache_events': 'False', 'log_path': 'logs', 'partial_parse': 'True'}
+[0m22:06:54.455841 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/khabbaoui-oth/Music/build_elt_pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:06:54.457009 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.06510228, "process_in_blocks": "0", "process_kernel_time": 0.142898, "process_mem_max_rss": "99292", "process_out_blocks": "16", "process_user_time": 1.401}
+[0m22:06:54.457895 [debug] [MainThread]: Command `dbt run` failed at 22:06:54.457707 after 0.07 seconds
+[0m22:06:54.458425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aa540ad4ef0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aa5401c7e60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7aa540179c40>]}
+[0m22:06:54.458870 [debug] [MainThread]: Flushing usage events
+[0m22:07:07.682250 [debug] [MainThread]: An error was encountered while trying to flush usage events

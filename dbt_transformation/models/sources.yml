@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: movielens
+    description: "Raw MovieLens data loaded from MinIO into Snowflake"
+    database: "{{ env_var('SF_DATABASE') }}"
+    schema: "{{ env_var('SF_SCHEMA') }}"
+    tables:
+      - name: raw_movies
+      - name: raw_ratings
+      - name: raw_tags
+      - name: raw_links
+      - name: raw_genome_scores
+      - name: raw_genome_tags
